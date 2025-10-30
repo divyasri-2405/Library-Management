@@ -1,0 +1,53 @@
+.App {
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: bold;
+  background-color: white;
+  background-image: url("https://img.freepik.com/free-vector/paper-style-white-monochrome-background_52683-66443.jpg");
+
+  /* Add these 👇 */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh; /* Full viewport height */
+}
+
+
+.form {
+  background: rgb(211, 75, 75);
+  padding: 20px;
+  display: inline-block;
+  border-radius: 10px;
+}
+
+input {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+}
+
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border: none;
+  background: #333;
+  color: white;
+  border-radius: 5px;
+}
+
+button:hover {
+  background:blue;
+}
+
+ul {
+  list-style-type: none;
+}
+
+li {
+  margin: 10px 0;
+}
+
+h1 {
+  color: #333;
+}
